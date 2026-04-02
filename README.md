@@ -37,7 +37,7 @@ This is the **Node.js & Express-based backend** of the Car Rental System built u
 1. Clone the repository:
 
 ```bash
-git clone https://github.com/SakethKumarTallam/CRBackend
+git clone https://github.com/sivap365/CRBackend
 cd CRBackend
 ```
 
@@ -67,7 +67,7 @@ If you are running locally the backend will run at `http://localhost:5001`
 This backend powers the frontend hosted on Vercel.
 
 🔗 Frontend Repo - 
-[Front End Repo URL](https://github.com/SakethKumarTallam/CarRentalWeb)
+[Front End Repo URL](https://github.com/sivap365/CarRentalWeb)
 
 
 ## 🌍 MongoDB Configuration
